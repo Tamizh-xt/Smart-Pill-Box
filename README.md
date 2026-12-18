@@ -39,7 +39,7 @@ This project places a **1 kg load cell under the pill box**. Before each schedul
 
 The LCD and RTC share the same I²C bus (SDA/SCL).
 
-![Circuit Diagram](images/circuit-diagram.png)
+![Circuit Diagram](images/image.png)
 
 ## ⚙️ How It Works
 1. **Startup:** the ESP32 connects to Wi-Fi and Firebase, then starts the RTC and load cell.
